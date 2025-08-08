@@ -119,20 +119,4 @@ Visit: [http://localhost:5173](http://localhost:5173)
 
 ---
 
-## 📄 License
 
-Licensed under the [MIT License](LICENSE).
-
----
-
-## 👤 Author
-
-**Ratul Hossain**
-Full-Stack Web Developer
-📍 Dhaka 1310, Bangladesh
-📧 [ratul.hossain.dev@gmail.com](mailto:ratul.hossain.dev@gmail.com)
-📞 +8801815555105
-
----
-
-> ⭐ If you found this project helpful, please consider giving it a star on GitHub!
